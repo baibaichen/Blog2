@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="250" viewBox="0 0 320 250" role="img" aria-labelledby="title">
+  <title id="title">第13题示意图</title>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#222" stroke-width="2">
+    <path d="M 20 195 H 295" marker-end="url(#arrow)"/>
+    <path d="M 70 225 V 25" marker-end="url(#arrow)"/>
+    <path d="M 70 120 L 200 195 M 70 120 L 220.1 195"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="19" font-style="italic">
+    <text x="298" y="215">x</text>
+    <text x="78" y="29">y</text>
+    <text x="49" y="217">O</text>
+    <text x="48" y="119">B</text>
+    <text x="187" y="220">A</text>
+    <text x="226" y="220">F</text>
+  </g>
+</svg>
