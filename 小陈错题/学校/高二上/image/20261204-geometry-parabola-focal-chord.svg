@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="295" viewBox="0 0 340 295" role="img" aria-labelledby="title">
+  <title id="title">A focal chord of a parabola and projections onto its directrix</title>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 30 150 H 300" marker-end="url(#arrow)"/>
+    <path d="M 130 272 V 15" marker-end="url(#arrow)"/>
+    <path d="M 100 18 V 272"/>
+    <path d="M 250 30 Q 25 142.5 221.88 255"/>
+    <path d="M 100 45 H 221.88 L 139.8 184.29 H 100"/>
+    <path d="M 221.88 45 L 130 150 L 139.8 184.29"/>
+  </g>
+  <g fill="#222">
+    <circle cx="221.88" cy="45" r="2.5"/><circle cx="139.8" cy="184.29" r="2.5"/>
+    <circle cx="160" cy="150" r="2.5"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="21" font-style="italic">
+    <text x="308" y="176">x</text><text x="141" y="22">y</text>
+    <text x="110" y="140">O</text><text x="164" y="173">F</text>
+    <text x="253" y="58">A</text><text x="175" y="203">B</text>
+    <text x="70" y="39">A<tspan baseline-shift="sub" font-size="14">1</tspan></text>
+    <text x="70" y="205">B<tspan baseline-shift="sub" font-size="14">1</tspan></text>
+  </g>
+</svg>

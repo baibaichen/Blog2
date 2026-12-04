@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="250" viewBox="0 0 310 250" role="img" aria-labelledby="title">
+  <title id="title">A line tangent to a circle</title>
+  <g fill="none" stroke="#222" stroke-width="2" stroke-linecap="round">
+    <circle cx="130" cy="108" r="64"/>
+    <path d="M 100 228.51 L 250 78.51"/>
+  </g>
+</svg>

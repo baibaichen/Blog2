@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="255" viewBox="0 0 330 255" role="img" aria-labelledby="title">
+  <title id="title">An ellipse with its foci on the y-axis</title>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 30 125 H 294" marker-end="url(#arrow)"/>
+    <path d="M 155 239 V 15" marker-end="url(#arrow)"/>
+    <ellipse cx="155" cy="125" rx="60" ry="95"/>
+    <path d="M 155 51.35 L 206.96 172.5 L 155 198.65"/>
+  </g>
+  <g fill="#222">
+    <circle cx="155" cy="51.35" r="2.5"/><circle cx="155" cy="198.65" r="2.5"/>
+    <circle cx="206.96" cy="172.5" r="2.5"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="20" font-style="italic">
+    <text x="302" y="150">x</text><text x="133" y="20">y</text><text x="132" y="150">O</text>
+    <text x="123" y="76">F<tspan baseline-shift="sub" font-size="13">1</tspan></text>
+    <text x="122" y="190">F<tspan baseline-shift="sub" font-size="13">2</tspan></text>
+    <text x="228" y="185">M</text>
+  </g>
+</svg>

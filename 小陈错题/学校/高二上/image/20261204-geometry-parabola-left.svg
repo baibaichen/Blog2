@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="245" viewBox="0 0 280 245" role="img" aria-labelledby="title">
+  <title id="title">A left-opening parabola, its focus, and its directrix</title>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round">
+    <path d="M 25 120 H 246" marker-end="url(#arrow)"/>
+    <path d="M 150 225 V 17" marker-end="url(#arrow)"/>
+    <path d="M 190 20 V 225"/>
+    <path d="M 99.375 30 Q 200.625 120 99.375 210"/>
+  </g>
+  <circle cx="110" cy="120" r="2.5" fill="#222"/>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="20" font-style="italic">
+    <text x="254" y="145">x</text><text x="129" y="24">y</text>
+    <text x="160" y="146">O</text><text x="94" y="146">F</text><text x="204" y="31">l</text>
+  </g>
+</svg>

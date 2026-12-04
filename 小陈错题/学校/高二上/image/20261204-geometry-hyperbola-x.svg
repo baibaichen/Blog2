@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="255" viewBox="0 0 340 255" role="img" aria-labelledby="title">
+  <title id="title">A hyperbola with its foci on the x-axis</title>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 20 125 H 308" marker-end="url(#arrow)"/>
+    <path d="M 160 235 V 18" marker-end="url(#arrow)"/>
+    <path d="M 284 25 C 247 50 220 87 220 125 C 220 163 247 200 284 225"/>
+    <path d="M 36 25 C 73 50 100 87 100 125 C 100 163 73 200 36 225"/>
+    <path d="M 81.9 125 L 238.13 70.13 L 238.1 125"/>
+  </g>
+  <g fill="#222">
+    <circle cx="81.9" cy="125" r="2.5"/><circle cx="238.1" cy="125" r="2.5"/>
+    <circle cx="238.13" cy="70.13" r="2.5"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="20" font-style="italic">
+    <text x="316" y="150">x</text><text x="138" y="23">y</text><text x="137" y="151">O</text>
+    <text x="61" y="151">F<tspan baseline-shift="sub" font-size="13">1</tspan></text>
+    <text x="231" y="151">F<tspan baseline-shift="sub" font-size="13">2</tspan></text>
+    <text x="260" y="85">M</text>
+  </g>
+</svg>

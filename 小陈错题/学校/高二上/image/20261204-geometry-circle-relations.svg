@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title">
+  <title id="title">Contained, internally tangent, intersecting, externally tangent, and separate circles</title>
+  <g fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round">
+    <g>
+      <circle cx="75" cy="105" r="54"/>
+      <circle cx="100" cy="105" r="14"/>
+      <path d="M 75 105 H 100"/>
+    </g>
+    <g transform="translate(200)">
+      <circle cx="70" cy="105" r="54"/>
+      <circle cx="105" cy="105" r="19"/>
+      <path d="M 70 105 H 105 M 124 30 V 180"/>
+    </g>
+    <g transform="translate(400)">
+      <circle cx="70" cy="105" r="46"/>
+      <circle cx="130" cy="105" r="24"/>
+      <path d="M 70 105 H 130 M 15 33.88 L 185 100.88 M 15 176.12 L 185 109.12"/>
+    </g>
+    <g transform="translate(600)">
+      <circle cx="65" cy="105" r="44"/>
+      <circle cx="131" cy="105" r="22"/>
+      <path d="M 65 105 H 131 M 109 30 V 180 M 25 44.19 L 185 100.76 M 25 165.81 L 185 109.24"/>
+    </g>
+    <g transform="translate(800)">
+      <circle cx="61" cy="105" r="38"/>
+      <circle cx="145" cy="105" r="24"/>
+      <path d="M 61 105 H 145 M 15 58.68 L 190 88.26 M 15 151.32 L 190 121.74 M 41 26.8 L 174 172.29 M 41 183.2 L 174 37.71"/>
+    </g>
+  </g>
+  <g fill="#222">
+    <circle cx="75" cy="105" r="2.5"/><circle cx="100" cy="105" r="2.5"/>
+    <circle cx="270" cy="105" r="2.5"/><circle cx="305" cy="105" r="2.5"/>
+    <circle cx="470" cy="105" r="2.5"/><circle cx="530" cy="105" r="2.5"/>
+    <circle cx="665" cy="105" r="2.5"/><circle cx="731" cy="105" r="2.5"/>
+    <circle cx="861" cy="105" r="2.5"/><circle cx="945" cy="105" r="2.5"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="18" font-style="italic">
+    <text x="58" y="130">O<tspan baseline-shift="sub" font-size="12">1</tspan></text>
+    <text x="139" y="111">O<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+    <text x="255" y="130">O<tspan baseline-shift="sub" font-size="12">1</tspan></text>
+    <text x="336" y="111">O<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+    <text x="455" y="130">O<tspan baseline-shift="sub" font-size="12">1</tspan></text>
+    <text x="553" y="72">O<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+    <text x="650" y="130">O<tspan baseline-shift="sub" font-size="12">1</tspan></text>
+    <text x="750" y="74">O<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+    <text x="845" y="130">O<tspan baseline-shift="sub" font-size="12">1</tspan></text>
+    <text x="963" y="68">O<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+  </g>
+</svg>
