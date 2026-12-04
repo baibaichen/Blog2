@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="300" viewBox="0 0 440 300" role="img" aria-labelledby="title">
+  <title id="title">Ellipse with foci F1 and F2 and point P</title>
+  <g fill="none" stroke="#111" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 155H414M406 150L414 155L406 160"/>
+    <path d="M200 265V28M195 36L200 28L205 36"/>
+    <ellipse cx="200" cy="155" rx="150" ry="75"/>
+    <path d="M70.096 155L258.661 85.962L329.904 155"/>
+  </g>
+  <g fill="#111">
+    <circle cx="70.096" cy="155" r="2.4"/>
+    <circle cx="329.904" cy="155" r="2.4"/>
+    <circle cx="258.661" cy="85.962" r="2.4"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="21" font-style="italic">
+    <text x="417" y="181">x</text>
+    <text x="179" y="181">O</text>
+    <text x="82" y="182">F<tspan font-size="14" dy="5">1</tspan></text>
+    <text x="301" y="182">F<tspan font-size="14" dy="5">2</tspan></text>
+    <text x="276" y="75">P</text>
+  </g>
+</svg>

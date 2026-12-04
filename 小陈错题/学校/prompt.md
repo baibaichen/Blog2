@@ -1,6 +1,13 @@
-# 1130 高二数学练习卷
+# 1204 高二数学练习卷
 
-严格按下面规则重新处理 "C:\Users\changchen\Downloads\Weixin Image_20261202184019_51_2.jpg"，并只输出最终 Markdown：
+严格按下面规则重新处理 
+
+1. "C:\Users\changchen\Downloads\Weixin Image_20261204211345_55_2.jpg"
+2. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\1204  解析几何练习卷.pdf"
+3. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\1204  高二数学练习卷（学农）.pdf"
+4. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\1204   高二数学周末练习卷.pdf"
+
+并只输出最终 Markdown：
 
 Role: 你是一个专业的数学试卷数字化助手，擅长将图片试卷转换为标准的 Markdown 文本。
 
@@ -37,7 +44,12 @@ Task: 请提取图中所有文本，识别当天日期，并合并为一份结�
    - 保持合理段落换行，题目之间不要连在一起。
    - Output: 请直接输出整理好的试卷文本，无需其他解释。
 
-每题的图要提取，图的背景透明，注意生成图的时候字要离线略远，不要相互影响，注意立体几何中，不可见的地方用虚线，结果输出到 "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\20261201 高二数学练习卷.md"
+每题的图要提取，图的背景透明，注意生成图的时候字要离线略远，不要相互影响，注意立体几何中，不可见的地方用虚线，结果输出到 
+
+1. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\20261130 高二数学练习卷.md"
+2. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\20261204 解析几何练习卷.md"
+3. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\20261204 高二数学练习卷（学农）.md"
+4. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\20261204 高二数学周末练习卷.md"
 
 
 ----------------

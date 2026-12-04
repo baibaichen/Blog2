@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="355" viewBox="0 0 430 355" role="img" aria-labelledby="title">
+  <title id="title">Ellipse with short axis CD and chord AB through P</title>
+  <g fill="none" stroke="#111" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 205H389M381 200L389 205L381 210"/>
+    <path d="M220 331V39M215 47L220 39L225 47"/>
+    <ellipse cx="220" cy="205" rx="132" ry="93.338"/>
+    <path d="M78 281L280 79"/>
+  </g>
+  <g fill="#111">
+    <circle cx="220" cy="139" r="2.4"/>
+    <circle cx="245.569" cy="113.431" r="2.4"/>
+    <circle cx="106.431" cy="252.569" r="2.4"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="21" font-style="italic">
+    <text x="395" y="197">x</text>
+    <text x="234" y="43">y</text>
+    <text x="197" y="230">O</text>
+    <text x="196" y="104">D</text>
+    <text x="197" y="320">C</text>
+    <text x="190" y="148">P</text>
+    <text x="266" y="109">A</text>
+    <text x="104" y="282">B</text>
+  </g>
+</svg>
