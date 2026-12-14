@@ -1,11 +1,8 @@
-# 1204 高中数学解析几何知识点
+# 1214 高二阶段测试练习 1
 
 严格按下面规则重新处理 
 
-1. "C:\Users\changchen\Downloads\4.jpg"
-   "C:\Users\changchen\Downloads\3.jpg"
-   "C:\Users\changchen\Downloads\2.jpg"
-   "C:\Users\changchen\Downloads\1.jpg"
+1. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\1214 高二阶段测试练习 1.pdf"
 
 并只输出最终 Markdown：
 
@@ -46,7 +43,7 @@ Task: 请提取图中所有文本，识别当天日期，并合并为一份结�
 
 每题的图要提取，图的背景透明，注意生成图的时候字要离线略远，不要相互影响，注意立体几何中，不可见的地方用虚线，结果输出到 
 
-1. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\高中数学解析几何知识点.md"
+1. "C:\Users\changchen\OpenSource\Blog2\小陈错题\学校\高二上\20261204 高二阶段测试练习 1.md"
 
 
 ----------------

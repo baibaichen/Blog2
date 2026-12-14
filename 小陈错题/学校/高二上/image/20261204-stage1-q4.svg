@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="316" viewBox="0 0 430 316" role="img" aria-labelledby="title">
+  <title id="title">Ellipse with chord AB through the left focus F1 and triangle AF2B</title>
+  <g fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 160H397M210 296V20"/>
+    <ellipse cx="210" cy="160" rx="160" ry="105.83"/>
+    <path d="M34.783 287L149.565 23M129.818 68.418L330 160L68.514 209.417"/>
+  </g>
+  <g fill="#111">
+    <path d="M400 160L387 156L390 160L387 164Z M210 17L206 30L210 27L214 30Z"/>
+    <circle cx="129.818" cy="68.418" r="3.3"/>
+    <circle cx="68.514" cy="209.417" r="3.3"/>
+    <circle cx="90" cy="160" r="3.3"/>
+    <circle cx="330" cy="160" r="3.3"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="22" font-style="italic">
+    <text x="405" y="167">x</text>
+    <text x="188" y="25">y</text>
+    <text x="185" y="150">O</text>
+    <text x="100" y="58">A</text>
+    <text x="35" y="222">B</text>
+    <text x="98" y="186">F<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="310" y="190">F<tspan dy="5" font-size="15" font-style="normal">2</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="336" viewBox="0 0 330 336" role="img" aria-labelledby="title">
+  <title id="title">Pyramid P-ABCD with E at the midpoint of PC and triangle BDE</title>
+  <g fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-dasharray="6 5" d="M116 211V35M116 211H292M116 211L28 299M116 211L204 299M116 211L204 123"/>
+    <path d="M116 35L28 299H204L292 211ZM116 35L204 299V123"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="22" font-style="italic">
+    <text x="105" y="25">P</text>
+    <text x="11" y="324">A</text>
+    <text x="205" y="324">B</text>
+    <text x="303" y="218">C</text>
+    <text x="87" y="212">D</text>
+    <text x="214" y="115">E</text>
+  </g>
+</svg>
