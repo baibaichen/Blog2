@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="255" viewBox="0 0 352 340" role="img" aria-labelledby="title">
+  <title id="title">第15题：三棱锥 P-ABC，O、M 分别为 AC、BC 的中点</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-dasharray="8 6" d="M176 218H35 M176 218H317 M176 218V36 M176 218L83 302"/>
+    <path d="M176 36L35 218L83 302L317 218Z M83 302L176 36L200 260"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-style="italic" font-size="23">
+    <text x="169" y="24">P</text>
+    <text x="10" y="225">A</text>
+    <text x="75" y="328">B</text>
+    <text x="326" y="226">C</text>
+    <text x="147" y="205">O</text>
+    <text x="204" y="284">M</text>
+  </g>
+</svg>

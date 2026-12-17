@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="225" viewBox="0 0 400 300" role="img" aria-labelledby="title">
+  <title id="title">第5题：过椭圆左焦点的直线与椭圆交于 A、B 两点</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="1.7" d="M14 153H368 M188 282V24"/>
+    <ellipse cx="188" cy="153" rx="150" ry="100"/>
+    <path d="M31.2 265.5L124.2 33 M110.43 67.41L299.8 153 56.81 201.48"/>
+  </g>
+  <g fill="#111">
+    <path d="M376 153L359 148 363 153 359 158Z M188 12L183 29 188 25 193 29Z"/>
+    <circle cx="110.43" cy="67.41" r="3.6"/>
+    <circle cx="56.81" cy="201.48" r="3.6"/>
+    <circle cx="76.2" cy="153" r="3.6"/>
+    <circle cx="299.8" cy="153" r="3.6"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="24" font-style="italic">
+    <text x="381" y="161">x</text>
+    <text x="162" y="25">y</text>
+    <text x="160" y="143">O</text>
+    <text x="83" y="55">A</text>
+    <text x="25" y="213">B</text>
+    <text x="84" y="178">F<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="286" y="185">F<tspan dy="5" font-size="16" font-style="normal">2</tspan></text>
+  </g>
+</svg>

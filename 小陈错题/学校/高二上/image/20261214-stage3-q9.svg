@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="309" viewBox="0 0 288 412" role="img" aria-labelledby="title">
+  <title id="title">第9题：过焦点 F 的直线与抛物线和圆依次交于 A、B、C、D</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 204H274 M66 396V16"/>
+    <path d="M237.5 8Q-105.5 204 237.5 400"/>
+    <circle cx="122" cy="204" r="56"/>
+    <path d="M168 20L82 364"/>
+  </g>
+  <g fill="#111">
+    <path d="M279 204L264 199L267 204L264 209Z M66 10L61 25L66 22L71 25Z"/>
+    <circle cx="157.862" cy="60.553" r="3"/>
+    <circle cx="135.582" cy="149.672" r="3"/>
+    <circle cx="122" cy="204" r="3"/>
+    <circle cx="108.418" cy="258.328" r="3"/>
+    <circle cx="100.138" cy="291.447" r="3"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-style="italic" font-size="22">
+    <text x="265" y="230">x</text>
+    <text x="41" y="26">y</text>
+    <text x="39" y="229">O</text>
+    <text x="96" y="194">F</text>
+    <text x="129" y="50">A</text>
+    <text x="148" y="141">B</text>
+    <text x="120" y="284">C</text>
+    <text x="75" y="311">D</text>
+  </g>
+</svg>

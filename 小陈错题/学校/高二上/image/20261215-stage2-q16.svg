@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="279" viewBox="0 0 304 372" role="img" aria-labelledby="title">
+  <title id="title">Right triangular prism ABC-A₁B₁C₁ with midpoints E and F on AA₁ and AB</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-dasharray="8 6" d="M126 261V33 M126 261H258 M126 261L50 337 M126 261L50 109"/>
+    <path d="M50 109L126 33H258L50 109V337L258 261V33 M50 223L154 299"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="23" font-style="italic">
+    <text x="13" y="115">A<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="269" y="40">B<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="116" y="20">C<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="37" y="363">A</text>
+    <text x="269" y="269">B</text>
+    <text x="136" y="250">C</text>
+    <text x="23" y="230">E</text>
+    <text x="161" y="323">F</text>
+  </g>
+</svg>

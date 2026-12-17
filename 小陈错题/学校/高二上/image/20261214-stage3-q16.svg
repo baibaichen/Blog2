@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="288" viewBox="0 0 328 384" role="img" aria-labelledby="title">
+  <title id="title">第16题：直线交抛物线于 M、N，O 为坐标原点，F 为焦点</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 202H310 M78 370V16"/>
+    <path d="M280.8 46Q-124.8 202 280.8 358"/>
+    <path d="M54 46L270 370 M114.113 136.17L78 202L255.22 347.83"/>
+  </g>
+  <g fill="#111">
+    <path d="M316 202L301 197L304 202L301 207Z M78 10L73 25L78 22L83 25Z"/>
+    <circle cx="78" cy="202" r="3"/>
+    <circle cx="108" cy="202" r="3.5"/>
+    <circle cx="114.113" cy="136.17" r="3.5"/>
+    <circle cx="255.22" cy="347.83" r="3.5"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-style="italic" font-size="22">
+    <text x="303" y="228">x</text>
+    <text x="53" y="26">y</text>
+    <text x="52" y="228">O</text>
+    <text x="103" y="191">F</text>
+    <text x="114" y="106">M</text>
+    <text x="267" y="342">N</text>
+  </g>
+</svg>

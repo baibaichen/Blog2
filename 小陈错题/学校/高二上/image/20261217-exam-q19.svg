@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="294" viewBox="0 0 336 392" role="img" aria-labelledby="title">
+  <title id="title">第19题：长方体 ABCD-A₁B₁C₁D₁</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-dasharray="8 6" d="M110 294V30 M110 294H286 M110 294L48 356 M48 92L286 294"/>
+    <path d="M48 92H224V356H48Z M48 92L110 30H286V294L224 356 M224 92L286 30"/>
+    <path d="M48 92L224 356 M224 92L286 294"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="24" font-style="italic">
+    <text x="20" y="368">A</text>
+    <text x="231" y="379">B</text>
+    <text x="297" y="302">C</text>
+    <text x="81" y="283">D</text>
+    <text x="13" y="99">A<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="189" y="120">B<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="297" y="36">C<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="79" y="22">D<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+  </g>
+</svg>
