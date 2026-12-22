@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="224" viewBox="0 0 360 280" role="img" aria-labelledby="title">
+  <title id="title">直三棱柱 ABC-A₁B₁C₁，点 M 在棱 BC 上</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 194L34 242 M118 194V26 M118 194H310 M118 194L226 242 M34 242L310 194" stroke-dasharray="6 5"/>
+    <path d="M34 242L118 26H310V194L226 242Z M226 242L310 26"/>
+  </g>
+  <circle cx="118" cy="110" r="3.5" fill="#111"/>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="23" font-style="italic">
+    <text x="8" y="263">A</text>
+    <text x="90" y="192">B</text>
+    <text x="92" y="25">C</text>
+    <text x="231" y="266">A<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="320" y="201">B<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="320" y="31">C<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="130" y="108">M</text>
+  </g>
+</svg>

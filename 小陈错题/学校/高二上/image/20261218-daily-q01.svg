@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="205" viewBox="0 0 300 256" role="img" aria-labelledby="title">
+  <title id="title">正三棱锥 S-ABC</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 180L260 151" stroke-dasharray="6 5"/>
+    <path d="M148 34L36 180 185 220 260 151Z M148 34L185 220"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="23" font-style="italic">
+    <text x="141" y="24">S</text>
+    <text x="10" y="188">A</text>
+    <text x="177" y="246">B</text>
+    <text x="270" y="158">C</text>
+  </g>
+</svg>

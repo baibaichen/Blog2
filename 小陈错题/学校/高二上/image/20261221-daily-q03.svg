@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="261" viewBox="0 0 360 290" role="img" aria-labelledby="title">
+  <title id="title">四棱锥 P-ABCD，E、F 分别为 PB、PC 的中点</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M124 202V34 M124 202L40 264 M124 202H320 M124 202L180 149" stroke-dasharray="6 6"/>
+    <path d="M124 34L40 264H236L320 202Z M124 34L236 264 M82 149L236 264 M180 149L320 202"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="25" font-style="italic">
+    <text x="105" y="24">P</text>
+    <text x="93" y="202">A</text>
+    <text x="10" y="274">B</text>
+    <text x="243" y="283">C</text>
+    <text x="332" y="211">D</text>
+    <text x="53" y="154">E</text>
+    <text x="192" y="141">F</text>
+  </g>
+</svg>

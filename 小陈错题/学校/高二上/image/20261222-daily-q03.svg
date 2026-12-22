@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="324" viewBox="0 0 324 324" role="img" aria-labelledby="title">
+  <title id="title">四面体 ABCD，E、F 分别是 AC、AD 的中点</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 210L266 204 M46 210L156 120" stroke-dasharray="6 6"/>
+    <path d="M46 36V210L226 292L266 204Z M46 36L226 292 M46 210L136 164L156 120"/>
+  </g>
+  <g fill="#111">
+    <circle cx="46" cy="36" r="4"/>
+    <circle cx="46" cy="210" r="4"/>
+    <circle cx="226" cy="292" r="4"/>
+    <circle cx="266" cy="204" r="4"/>
+    <circle cx="136" cy="164" r="4"/>
+    <circle cx="156" cy="120" r="4"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="25" font-style="italic">
+    <text x="15" y="28">A</text>
+    <text x="12" y="221">B</text>
+    <text x="242" y="313">C</text>
+    <text x="282" y="213">D</text>
+    <text x="162" y="174">E</text>
+    <text x="164" y="104">F</text>
+  </g>
+</svg>
