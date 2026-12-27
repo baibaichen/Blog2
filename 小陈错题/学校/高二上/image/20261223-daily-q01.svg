@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="344" viewBox="0 0 344 344" role="img" aria-labelledby="title">
+  <title id="title">圆锥的顶点 P、底面圆心 O 和弦 AB</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44.61 211.58A134 78 0 0 1 291.39 211.58 M168 42V242 M168 242L65.35 292.14L293.92 268.68Z" stroke-dasharray="7 6"/>
+    <path d="M44.61 211.58L168 42L291.39 211.58A134 78 0 1 1 44.61 211.58 M65.35 292.14L168 42L293.92 268.68"/>
+  </g>
+  <g fill="#111">
+    <circle cx="168" cy="42" r="3"/>
+    <circle cx="168" cy="242" r="3"/>
+    <circle cx="65.35" cy="292.14" r="3"/>
+    <circle cx="293.92" cy="268.68" r="3"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="26" font-style="italic" text-anchor="middle">
+    <text x="168" y="28">P</text>
+    <text x="143" y="230">O</text>
+    <text x="40" y="319">A</text>
+    <text x="317" y="290">B</text>
+  </g>
+</svg>

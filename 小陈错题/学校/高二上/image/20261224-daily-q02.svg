@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="464" viewBox="0 0 464 464" role="img" aria-labelledby="title">
+  <title id="title">椭圆与四边形 F₁MPN，线段 PN 交 x 轴于点 Q</title>
+  <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 246H430 M216 452V23" stroke-width="2.6"/>
+    <ellipse cx="216" cy="246" rx="152" ry="131.636"/>
+    <path d="M140 246L216 46.985L330 158.931L216 275.023Z"/>
+  </g>
+  <path fill="#111" d="M446 246L428 240V252Z M216 7L210 25H222Z"/>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="30" font-style="italic">
+    <text x="433" y="278">x</text>
+    <text x="185" y="29">y</text>
+    <text x="103" y="227">F<tspan dy="7" font-size="20" font-style="normal">1</tspan></text>
+    <text x="231" y="52">M</text>
+    <text x="343" y="145">P</text>
+    <text x="254" y="278">Q</text>
+    <text x="231" y="305">N</text>
+  </g>
+</svg>
