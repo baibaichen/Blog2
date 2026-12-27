@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="266" viewBox="0 0 236 266" role="img" aria-labelledby="title">
+  <title id="title">汽车前灯反射镜的抛物线轴截面</title>
+  <g fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 18 Q-58 124 130 230"/>
+    <ellipse cx="130" cy="124" rx="16" ry="106"/>
+    <path d="M130 18H181 M130 230H181 M171 18V105 M171 144V230 M36 124V256 M130 230V256 M36 247H49 M117 247H130"/>
+  </g>
+  <path fill="#111" d="M171 18l-5 10h10z M171 230l-5-10h10z M36 247l10-5v10z M130 247l-10-5v10z"/>
+  <circle cx="66" cy="124" r="2.4" fill="#111"/>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="19">
+    <text x="13" y="129" font-style="italic">O</text>
+    <text x="73" y="142" font-style="italic">F</text>
+    <text x="153" y="131">24 cm</text>
+    <text x="58" y="253">10 cm</text>
+  </g>
+</svg>

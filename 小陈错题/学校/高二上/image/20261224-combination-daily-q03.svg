@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="242" viewBox="0 0 254 242" role="img" aria-labelledby="title">
+  <title id="title">正方体 ABCD－A₁B₁C₁D₁ 与底面动点 P</title>
+  <g fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M39 204H170V73H39Z M39 73l44-36h131l-44 36 M214 37v131l-44 36"/>
+    <path d="M39 204l44-36h131 M83 37v131 M83 37l50 150" stroke-dasharray="5 4"/>
+  </g>
+  <circle cx="133" cy="187" r="2.3" fill="#111"/>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="19" font-style="italic">
+    <text x="18" y="221">A</text>
+    <text x="174" y="223">B</text>
+    <text x="223" y="174">C</text>
+    <text x="63" y="163">D</text>
+    <text x="12" y="72">A<tspan dy="5" font-size="12" font-style="normal">1</tspan></text>
+    <text x="181" y="92">B<tspan dy="5" font-size="12" font-style="normal">1</tspan></text>
+    <text x="224" y="36">C<tspan dy="5" font-size="12" font-style="normal">1</tspan></text>
+    <text x="60" y="25">D<tspan dy="5" font-size="12" font-style="normal">1</tspan></text>
+    <text x="140" y="194">P</text>
+  </g>
+</svg>
