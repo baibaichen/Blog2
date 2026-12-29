@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="277" viewBox="0 0 350 346" role="img" aria-labelledby="title">
+  <title id="title">正方体 ABCD-A₁B₁C₁D₁，M、N 分别为 A₁D、D₁B 的中点</title>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 306L106 240H310 M106 36V240L244 306 M40 102L106 240 M106 36L244 306 M73 171H175" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <path d="M40 306H244L310 240V36H106L40 102Z M40 102H244L310 36 M244 306V102L106 36" stroke-width="2"/>
+  </g>
+  <g fill="#111">
+    <circle cx="73" cy="171" r="2.8"/>
+    <circle cx="175" cy="171" r="2.8"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="23" font-style="italic" text-anchor="middle">
+    <text x="23" y="328">A</text>
+    <text x="252" y="331">B</text>
+    <text x="330" y="248">C</text>
+    <text x="86" y="246">D</text>
+    <text x="19" y="105">A<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="266" y="114">B<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="330" y="36">C<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="94" y="22">D<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="59" y="201">M</text>
+    <text x="195" y="165">N</text>
+  </g>
+</svg>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="860" viewBox="0 0 900 860" role="img" aria-labelledby="title desc">
+  <title id="title">正方体中线段 DP 扫过的面积</title>
+  <desc id="desc">用平行于 CC₁ 的 DD₁ 找到角 PD₁D 为 30°。直角三角形中，DD₁ 为 1，DP 为根号 3 除以 3。俯视底面，P 在 DA 上的 E 与 DC 上的 F 之间沿圆弧运动，DP 扫过四分之一圆面，面积为 π/12。</desc>
+  <style>
+    text { font: 21px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #192f49 }
+    .heading { font-size: 25px; font-weight: bold }
+    .step { font: bold 21px Arial, sans-serif; fill: white; text-anchor: middle }
+    .point { font: italic 24px "Times New Roman", serif }
+    .math { font: 26px "Times New Roman", serif }
+    .blue { fill: #2258ba }
+    .teal { fill: #007764 }
+    .orange { fill: #bd4809 }
+    .edge { fill: none; stroke: #8191a5; stroke-width: 2 }
+    .axis { stroke: #3167c4; stroke-width: 4 }
+    .slant { stroke: #243c58; stroke-width: 3.5 }
+    .radius { stroke: #008673; stroke-width: 5 }
+    .angle { fill: #ffdfad; stroke: #d9651f; stroke-width: 2 }
+    @media (prefers-reduced-motion: no-preference) {
+      .swing { animation: swing 9s ease-in-out infinite }
+      .upright { --start: -90deg }
+    }
+    @keyframes swing {
+      0%, 8%, 92%, 100% { transform: rotate(var(--start, 90deg)) }
+      44%, 56% { transform: rotate(0deg) }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#3167c4"/>
+    </marker>
+    <g id="length" text-anchor="middle">
+      <path d="M-19 -13l4 -2 5 10 6 -22h20M-21 0h42" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <text class="math" x="6" y="-5">3</text>
+      <text class="math" y="24">3</text>
+    </g>
+  </defs>
+  <rect width="900" height="860" fill="white"/>
+  <path d="M450 24V425M28 448H872" stroke="#d5dfe9" stroke-width="2"/>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="46" cy="39" r="17" fill="#243c58"/>
+    <text class="step" x="46" y="46">1</text>
+    <text class="heading" x="76" y="48">在正方体里找到 30°</text>
+
+    <path d="M78 350 167 285H349L260 350Z" fill="#eff5fa"/>
+    <path class="edge" d="M78 350V168L167 103H349V285L260 350ZM78 168H260L349 103M260 168V350"/>
+    <path class="edge" d="M78 350 167 285H349" stroke-dasharray="6 6"/>
+    <path d="M167 103V285L232.31 303.76Z" fill="#c4eee5" fill-opacity=".85"/>
+    <path class="angle" d="M167 103v42a42 42 0 0 0 12.99 -2.06Z"/>
+    <path class="axis" d="M349 103V285M167 103V285"/>
+    <path d="M340 82H285M225 82H175" stroke="#3167c4" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text class="blue" x="233" y="89">平移</text>
+    <path class="slant" d="M167 103 232.31 303.76"/>
+    <path class="radius" d="M167 285 232.31 303.76"/>
+    <circle cx="232.31" cy="303.76" r="5.5" fill="#d9651f"/>
+    <text class="math orange" x="194" y="149">30°</text>
+    <text class="point" x="53" y="368">A</text>
+    <text class="point" x="268" y="369">B</text>
+    <text class="point" x="360" y="293">C</text>
+    <text class="point" x="141" y="280">D</text>
+    <text class="point" x="45" y="172">A₁</text>
+    <text class="point" x="271" y="185">B₁</text>
+    <text class="point" x="359" y="108">C₁</text>
+    <text class="point" x="134" y="102">D₁</text>
+    <text class="point orange" x="228" y="331">P</text>
+    <text x="225" y="413" text-anchor="middle"><tspan class="blue">CC₁ ∥ DD₁</tspan>，所以 ∠PD₁D = 30°</text>
+  </g>
+
+  <g stroke-linejoin="round">
+    <circle cx="493" cy="39" r="17" fill="#243c58"/>
+    <text class="step" x="493" y="46">2</text>
+    <text class="heading" x="523" y="48">正对着三角形 D₁DP 看</text>
+
+    <path d="M596 92V340H739.18Z" fill="#e1f6f0"/>
+    <path class="angle" d="M596 92v62a62 62 0 0 0 31 -8.31Z"/>
+    <path d="M596 320h20v20" fill="none" stroke="#243c58" stroke-width="2"/>
+    <path class="axis" d="M596 92V340"/>
+    <path class="slant" d="M596 92 739.18 340"/>
+    <path class="radius" d="M596 340H739.18"/>
+    <circle cx="739.18" cy="340" r="5.5" fill="#d9651f"/>
+    <text class="point" x="562" y="97">D₁</text>
+    <text class="point" x="568" y="350">D</text>
+    <text class="point orange" x="750" y="350">P</text>
+    <text class="math orange" x="606" y="196">30°</text>
+    <text class="math blue" x="565" y="226">1</text>
+    <text class="point teal" x="652" y="369">DP</text>
+    <text class="math" x="652" y="414" text-anchor="middle"><tspan class="teal" font-style="italic">DP</tspan> = 1 × tan 30° =</text>
+    <use href="#length" x="780" y="405" color="#192f49"/>
+  </g>
+
+  <circle cx="46" cy="484" r="17" fill="#243c58"/>
+  <text class="step" x="46" y="491">3</text>
+  <text class="heading" x="76" y="493">从正上方看底面 ABCD</text>
+  <g transform="translate(86 541)">
+    <rect width="276" height="276" fill="#f8fafc" stroke="#8191a5" stroke-width="2"/>
+    <path d="M0 0H159.349A159.349 159.349 0 0 1 0 159.349Z" fill="#bcecdf" stroke="#008673" stroke-width="2"/>
+    <path d="M147.22 60.98 0 0 112.68 112.68M0 0 60.98 147.22" stroke="#60b6a6" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+    <path d="M0 159.349A159.349 159.349 0 0 0 159.349 0" fill="none" stroke="#d9651f" stroke-width="4"/>
+    <path d="M33.32 210.38A213 213 0 0 0 210.38 33.32" fill="none" stroke="#3167c4" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text class="math blue" x="159" y="184">90°</text>
+    <path d="M0 18H18V0" fill="none" stroke="#243c58" stroke-width="2"/>
+    <text class="point" x="-27" y="5">D</text>
+    <text class="point" x="285" y="6">C</text>
+    <text class="point" x="-26" y="291">A</text>
+    <text class="point" x="284" y="291">B</text>
+    <text class="point orange" x="-26" y="167">E</text>
+    <text class="point orange" x="152" y="-10">F</text>
+    <g class="swing" transform="rotate(30)">
+      <path class="radius" d="M0 0H159.349"/>
+      <g transform="translate(159.349 0)">
+        <circle r="6" fill="#d9651f" stroke="white" stroke-width="2"/>
+        <text class="point orange swing upright" transform="rotate(-30)" x="10" y="22">P</text>
+      </g>
+    </g>
+    <circle r="4.5" fill="#243c58"/>
+  </g>
+
+  <path d="M441 554Q460 554 460 535" fill="none" stroke="#d9651f" stroke-width="4"/>
+  <text x="477" y="553"><tspan class="orange" font-weight="bold">点 P</tspan> 走过的是圆弧 EF。</text>
+  <path d="M441 583h22a22 22 0 0 1 -22 22Z" fill="#bcecdf" stroke="#008673" stroke-width="2"/>
+  <text x="477" y="602"><tspan class="teal" font-weight="bold">线段 DP</tspan> 扫过的是整个扇形 DEF。</text>
+  <text x="441" y="665">因为 DP &lt; 1，线段碰不到 AB 和 BC，</text>
+  <text x="441" y="701">可以从 DA 一直转到 DC，恰好转过 <tspan class="blue" font-weight="bold">90°</tspan>。</text>
+  <g transform="translate(441 780)" fill="none" stroke="#192f49" stroke-width="1.8">
+    <g stroke="none" text-anchor="middle">
+      <text class="math" x="23" y="8"><tspan font-style="italic">S</tspan> =</text>
+      <text class="math" x="67" y="-6">1</text>
+      <text class="math" x="67" y="24">4</text>
+      <text class="math" x="128" y="8">× π ×</text>
+      <use href="#length" x="210" color="#192f49"/>
+      <text class="math" x="256" y="-14">²</text>
+      <text class="math" x="288" y="8">=</text>
+      <text class="math teal" x="334" y="-6">π</text>
+      <text class="math teal" x="334" y="24">12</text>
+    </g>
+    <path d="M52 0H82M188 -29Q166 0 188 29M232 -29Q254 0 232 29"/>
+    <path d="M313 0H355" stroke="#007764"/>
+  </g>
+</svg>

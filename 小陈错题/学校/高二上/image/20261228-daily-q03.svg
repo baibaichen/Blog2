@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="244" viewBox="0 0 325 305" role="img" aria-labelledby="title">
+  <title id="title">四棱锥 P-ABCD，E、F 分别为 BC、PC 的中点</title>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M94 36V218H292 M30 266L94 218 228 266 M129 266L94 218 161 151" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <path d="M94 36L30 266H228L292 218Z M94 36L228 266 M129 266L161 151" stroke-width="2"/>
+  </g>
+  <g fill="#111">
+    <circle cx="94" cy="36" r="2.8"/>
+    <circle cx="94" cy="218" r="2.8"/>
+    <circle cx="30" cy="266" r="2.8"/>
+    <circle cx="228" cy="266" r="2.8"/>
+    <circle cx="292" cy="218" r="2.8"/>
+    <circle cx="129" cy="266" r="2.8"/>
+    <circle cx="161" cy="151" r="2.8"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="23" font-style="italic" text-anchor="middle">
+    <text x="94" y="24">P</text>
+    <text x="74" y="210">A</text>
+    <text x="16" y="288">B</text>
+    <text x="235" y="292">C</text>
+    <text x="307" y="213">D</text>
+    <text x="129" y="292">E</text>
+    <text x="180" y="154">F</text>
+  </g>
+</svg>

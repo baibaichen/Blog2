@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="214" viewBox="0 0 318 268" role="img" aria-labelledby="title">
+  <title id="title">平行六面体 ABCD-A₁B₁C₁D₁</title>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 228L91 178H255 M91 178L115 32" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <path d="M34 228H198L255 178 279 32H115L58 82Z M58 82H222L279 32 M222 82L198 228" stroke-width="2"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="23" font-style="italic" text-anchor="middle">
+    <text x="19" y="249">A</text>
+    <text x="203" y="252">B</text>
+    <text x="274" y="186">C</text>
+    <text x="73" y="168">D</text>
+    <text x="35" y="84">A<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="209" y="68">B<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="299" y="34">C<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="104" y="20">D<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+  </g>
+</svg>

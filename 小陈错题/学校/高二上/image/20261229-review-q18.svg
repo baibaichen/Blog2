@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="648" height="324" viewBox="0 0 720 360" role="img" aria-labelledby="title">
+  <title id="title">图1 三棱柱 ABC-A₁B₁C₁；图2 四棱锥 B-ACC₁A₁ 和三棱锥 B-A₁B₁C₁</title>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="1.6" stroke-dasharray="6 5">
+      <path d="M40 306L88 258H222 M88 258V36L222 258"/>
+      <path d="M315 306L363 258H497 M363 258V36"/>
+      <path d="M541 36L675 258"/>
+    </g>
+    <g stroke-width="2">
+      <path d="M40 306V84L88 36H222V258Z M222 36L40 84 222 258"/>
+      <path d="M315 306V84L363 36 497 258Z M315 84L497 258"/>
+      <path d="M493 84L541 36H675V258Z M493 84L675 36"/>
+    </g>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="22" font-style="italic" text-anchor="middle">
+    <text x="70" y="252">A</text>
+    <text x="239" y="271">B</text>
+    <text x="30" y="328">C</text>
+    <text x="79" y="22">A<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="243" y="41">B<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="19" y="88">C<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="345" y="252">A</text>
+    <text x="511" y="279">B</text>
+    <text x="305" y="328">C</text>
+    <text x="361" y="22">A<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="294" y="88">C<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="682" y="282">B</text>
+    <text x="533" y="22">A<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="696" y="41">B<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+    <text x="472" y="88">C<tspan dy="5" font-size="15" font-style="normal">1</tspan></text>
+  </g>
+  <g fill="#111" font-family="SimSun, serif" font-size="20" text-anchor="middle">
+    <text x="131" y="348">图 1</text>
+    <text x="495" y="348">图 2</text>
+  </g>
+</svg>
