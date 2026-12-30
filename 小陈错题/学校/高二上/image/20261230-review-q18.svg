@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="276" viewBox="0 0 360 345" role="img" aria-labelledby="title">
+  <title id="title">圆锥 SO，底面直径 AB，母线 SA 的中点 P 与底面圆周上的点 C</title>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 265C61 235 115 217 180 217S299 235 320 265 M40 265H320 M180 38V265L110 306.57 M110 151.5V306.57" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <path d="M40 265L180 38L320 265A140 48 0 0 1 40 265Z" stroke-width="2"/>
+  </g>
+  <g fill="#111">
+    <circle cx="110" cy="151.5" r="2.8"/>
+    <circle cx="110" cy="306.57" r="2.8"/>
+    <circle cx="180" cy="265" r="2.5"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="23" font-style="italic" text-anchor="middle">
+    <text x="180" y="25">S</text>
+    <text x="20" y="272">A</text>
+    <text x="340" y="272">B</text>
+    <text x="197" y="291">O</text>
+    <text x="87" y="153">P</text>
+    <text x="103" y="333">C</text>
+  </g>
+</svg>
