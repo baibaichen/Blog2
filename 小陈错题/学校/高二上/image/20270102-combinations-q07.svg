@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="148" viewBox="0 0 208 148" role="img" aria-labelledby="title">
+  <title id="title">三行四列的正方形网格，左上角为 A，右下角为 B</title>
+  <g fill="none" stroke="#111" stroke-width="1.5">
+    <rect x="32" y="20" width="144" height="108"/>
+    <path d="M68 20V128 M104 20V128 M140 20V128 M32 56H176 M32 92H176"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="21" font-style="italic">
+    <text x="8" y="22">A</text>
+    <text x="186" y="141">B</text>
+  </g>
+</svg>

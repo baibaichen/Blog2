@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="413" height="181" viewBox="0 0 516 226" role="img" aria-labelledby="title">
+  <title id="title">细绳从 A 绕圆柱侧面两周到达 A₁，右侧为侧面展开图</title>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="1.6" stroke-dasharray="6 5">
+      <path d="M16 184A72 15 0 0 1 160 184"/>
+      <path d="M16 76C16 61.4 48.2 49.3 88 43S160 38 160 40 M16 148C16 133.4 48.2 121.3 88 115S160 110 160 112"/>
+    </g>
+    <g stroke-width="2">
+      <ellipse cx="88" cy="40" rx="72" ry="15"/>
+      <path d="M16 40V184A72 15 0 0 0 160 184V40H499.3V184H160"/>
+      <path d="M16 76C16 90.6 48.2 102.7 88 109S160 114 160 112 M16 148C16 162.6 48.2 174.7 88 181S160 186 160 184"/>
+    </g>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="24" font-style="italic" text-anchor="middle">
+    <text x="170" y="214">A</text>
+    <text x="184" y="24">A<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="290" viewBox="0 0 362 362" role="img" aria-labelledby="title">
+  <title id="title">平行六面体 ABCD-A₁B₁C₁D₁，上底面对角线交于 F，连接 AF</title>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 321L114 237H278 M114 237L156 39 M34 321L198 81" stroke-width="1.6" stroke-dasharray="7 6"/>
+    <path d="M34 321H198L278 237 320 39H156L76 123Z M76 123H240L320 39 M240 123L198 321" stroke-width="2.1"/>
+    <path d="M76 123L320 39 M156 39L240 123" stroke-width="1.8"/>
+  </g>
+  <circle cx="198" cy="81" r="2.8" fill="#111"/>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="23" font-style="italic" text-anchor="middle">
+    <text x="16" y="341">A</text>
+    <text x="202" y="350">B</text>
+    <text x="300" y="245">C</text>
+    <text x="124" y="265">D</text>
+    <text x="49" y="126">A<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="263" y="149">B<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="339" y="28">C<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="143" y="24">D<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+    <text x="201" y="68">F</text>
+  </g>
+</svg>

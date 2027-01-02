@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="298" height="208" viewBox="0 0 372 260" role="img" aria-labelledby="title">
+  <title id="title">三角形 A′O′B′ 的斜二测直观图</title>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M197 69H291L158 202" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <path d="M14 202H328 M33 233L239 27 M158 202V193 M130.5 135.5H122 M197 69H188" stroke-width="1.8"/>
+    <path d="M64 202L291 69 252 202Z" stroke-width="2.2"/>
+  </g>
+  <g fill="#111">
+    <path d="M338 202L321 196 324 202 321 208Z M246 20L230 28 236 30 238 36Z"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="24" text-anchor="middle">
+    <text x="158" y="230">2</text>
+    <text x="252" y="230">4</text>
+    <text x="106" y="141">2</text>
+    <text x="172" y="75">4</text>
+    <g font-style="italic">
+      <text x="339" y="230">x′</text>
+      <text x="266" y="34">y′</text>
+      <text x="69" y="232">O′</text>
+      <text x="315" y="75">A′</text>
+      <text x="280" y="191">B′</text>
+    </g>
+  </g>
+</svg>

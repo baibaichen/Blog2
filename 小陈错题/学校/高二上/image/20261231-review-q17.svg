@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="264" viewBox="0 0 330 330" role="img" aria-labelledby="title">
+  <title id="title">正方体 ABCD-A′B′C′D′ 及面对角线 A′B</title>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 284L108 231H284 M108 231V55" stroke-width="1.6" stroke-dasharray="7 6"/>
+    <path d="M42 284V108L108 55H284V231L218 284Z M42 108H218L284 55 M218 108V284L42 108" stroke-width="2.1"/>
+  </g>
+  <g fill="#111" font-family="Times New Roman, serif" font-size="24" font-style="italic" text-anchor="middle">
+    <text x="24" y="310">A</text>
+    <text x="223" y="313">B</text>
+    <text x="306" y="245">C</text>
+    <text x="116" y="261">D</text>
+    <text x="20" y="104">A′</text>
+    <text x="244" y="136">B′</text>
+    <text x="302" y="42">C′</text>
+    <text x="101" y="38">D′</text>
+  </g>
+</svg>
